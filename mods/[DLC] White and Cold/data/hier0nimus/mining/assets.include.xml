@@ -3527,6 +3527,10 @@
         <Pausable/>
         <IncidentInfectable>
           <Infectable>
+            <Fire>
+              <Base>0</Base>
+              <Escalated>0</Escalated>
+            </Fire>
             <Riot>
               <Base>0</Base>
               <Escalated>0</Escalated>
@@ -3534,16 +3538,23 @@
             <Illness>
               <Escalated>0</Escalated>
             </Illness>
+            <Explosion>
+              <Base>0</Base>
+              <Escalated>0</Escalated>
+            </Explosion>
           </Infectable>
           <Explosion>
-            <ExplosionCoreDamage>2000</ExplosionCoreDamage>
-            <DamageExplosionCheckMax>40</DamageExplosionCheckMax>
+            <DamageExplosionChance>0</DamageExplosionChance>
           </Explosion>
           <IncidentInfectionChanceFactors>
             <Fire>
-              <BaseChance>10</BaseChance>
-              <DensityFactor>0.1</DensityFactor>
-              <DensityDistance>20</DensityDistance>
+              <BaseChance>0</BaseChance>
+              <DensityFactor>0</DensityFactor>
+              <DensityDistance>0</DensityDistance>
+              <FactoryProductivityFactor>0</FactoryProductivityFactor>
+              <FactoryOvertimeFactor>0</FactoryOvertimeFactor>
+              <FactoryUndertimeFactor>0</FactoryUndertimeFactor>
+              <FactoryHappinessFactor>0</FactoryHappinessFactor>
             </Fire>
             <Riot>
               <FactoryOvertimeFactor>0</FactoryOvertimeFactor>
@@ -3561,7 +3572,10 @@
             </Illness>
             <Explosion>
               <BaseChance>0</BaseChance>
-              <FactoryProductivityFactor>0.025</FactoryProductivityFactor>
+              <FactoryProductivityFactor>0</FactoryProductivityFactor>
+              <FactoryOvertimeFactor>0</FactoryOvertimeFactor>
+              <FactoryUndertimeFactor>0</FactoryUndertimeFactor>
+              <FactoryHappinessFactor>0</FactoryHappinessFactor>
               <HappinessMin>0</HappinessMin>
               <HappinessMax>0</HappinessMax>
               <SatisfactionThreshold>0</SatisfactionThreshold>
